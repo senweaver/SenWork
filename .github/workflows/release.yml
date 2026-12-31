@@ -633,7 +633,7 @@ jobs:
                   raise SystemExit(f"::error::empty signature: {sig_name}")
               return signature
 
-          macos = find(r"^senwork\.app\.tar\.gz$")
+          macos = find(r"^senwork(?:_.*)?\.app\.tar\.gz$")
           nsis = find(r"^senwork_.*_x64-setup\.exe$")
           msi = find(r"^senwork_.*_x64_en-US\.msi$")
           appimage = find(r"(?i)^senwork(?:-desktop)?_.*_amd64\.AppImage$")
