@@ -212,7 +212,7 @@ jobs:
               lipo -create "$node_path" "$RUNNER_TEMP/senwork-node-x64" -output node
               chmod +x node
               codesign --force --sign - node
-              lipo -verify_arch arm64 x86_64 node
+              lipo node -verify_arch arm64 x86_64
               ;;
             Linux) install -m 0755 "$node_path" node ;;
           esac
