@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="studio" x2=".85" y2=".7"><stop stop-color="#c2ced0"/><stop offset="1" stop-color="#faf3e5"/></linearGradient>
+    <g id="model">
+      <path fill="#26222a" d="M-24-9q-1-39 29-30 21 2 23 37t16 46q-37 26-81-4z"/>
+      <path fill="#dc936d" d="M-18-13q0 25 12 27l-2 13 21-1-4-19 7-21-18-12z"/>
+      <path fill="#30212a" d="M-18-9l3 4 28 1 4-5z"/><path fill="#a54639" d="M-10 4h10l-6 3z"/>
+      <path stroke="#e59f7c" stroke-linecap="round" stroke-width="11" fill="none" d="M-17 29l-13 41 15 22M17 29l17 39-19 23"/>
+      <path fill="#ecb091" d="M-17 60h33l6 21h-45z"/><path fill="#fff" d="M-23 22l14-3q9 16 19 0l13 6-6 39h-35z"/>
+      <path fill="#6088a5" d="M-22 77l44-1 11 81-24 1-13-58-2 58h-24z"/>
+      <path fill="none" stroke="#a0bccd" stroke-width="2" d="M-20 83h44M-12 86l-7 63M12 86l10 64"/>
+      <path fill="#fff" d="M-30 155h24v10h-38zM9 155h24l10 10H9z"/>
+    </g>
+    <clipPath id="frame"><path d="M0 0h148v198H0z"/></clipPath>
+  </defs>
+  <path fill="white" d="M0 0h300v400H0z"/>
+  <g clip-path="url(#frame)"><path fill="url(#studio)" d="M0 0h148v198H0z"/><use href="#model" transform="translate(79 43) rotate(5) scale(.9)"/></g>
+  <g transform="translate(152)" clip-path="url(#frame)"><path fill="#e6c5ad" d="M0 0h148v198H0z"/><use href="#model" transform="translate(70 97) rotate(-11) scale(-2.2 2.2)"/></g>
+  <g transform="translate(0 202)" clip-path="url(#frame)"><path fill="#91a4a5" d="M0 0h148v198H0z"/><path fill="#dae0dc" d="M0 60L139 0 0 0zM148 98L0 181v17h148z"/><use href="#model" transform="translate(91 64) rotate(12) scale(1.5)"/></g>
+  <g transform="translate(152 202)" clip-path="url(#frame)"><path fill="url(#studio)" d="M0 0h148v198H0z"/><use href="#model" transform="translate(59 54) rotate(-10) scale(-1.15 1.15)"/></g>
+</svg>

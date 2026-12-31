@@ -1,0 +1,96 @@
+.sw-control {
+  container: control / inline-size;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sw-control :where(button, input, select, textarea) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sw-control button:focus-visible,
+.sw-control :is(input, textarea, select):focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: -2px;
+}
+
+.sw-control :is(button, input, textarea, select):is([class*='text-[10px]'], [class*='text-[11px]'], [class*='text-[12px]']) {
+  font-size: 0.8125rem;
+}
+
+.sw-control button:is(.rounded-md, .rounded-lg, .rounded-xl):not([class*=' h-']) {
+  min-height: 30px;
+}
+
+.sw-control :is(span, p, div):is([class*='text-[9px]'], [class*='text-[10px]'], [class*='text-[11px]']):not(.material-symbols-outlined) {
+  font-size: 0.75rem;
+}
+
+.sw-control .sw-control-split {
+  display: grid;
+  grid-template-columns: minmax(340px, 42%) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.sw-control .sw-control-split > div {
+  min-width: 0;
+}
+
+.sw-control .sw-control-scroll {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.sw-control .sw-control-toolbar {
+  max-height: max(42px, 35%);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sw-control .sw-control-dialog > .min-h-0.flex-1 {
+  min-height: min(84px, 35vh);
+}
+
+.sw-control .sw-control-dialog > .shrink-0 > .flex {
+  flex-wrap: wrap;
+}
+
+.sw-control .sw-control-dialog {
+  max-width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+.sw-control .sw-control-dialog > .shrink-0 {
+  flex-wrap: wrap;
+}
+
+@container control (max-width: 740px) {
+  .sw-control .sw-control-split {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(280px, 3fr) minmax(160px, 2fr);
+    overflow-y: auto;
+  }
+
+  .sw-control .sw-control-split > div:first-child {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .sw-control .sw-control-dialog:is(.h-full, .max-h-full) {
+    border-radius: 12px;
+  }
+
+  .sw-control .sw-control-dialog :is(.grid-cols-2, .grid-cols-3) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sw-control .sw-control-toolbar {
+    gap: 8px;
+    padding: 8px 12px;
+  }
+}

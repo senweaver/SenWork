@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SenWork</title>
+    <style>
+
+      html, body, #root { height: 100%; width: 100%; margin: 0; overflow: hidden; background: transparent; }
+
+      .__boot_frame {
+        position: fixed;
+        inset: 0;
+        border-radius: 0;
+        background: #FCFCFC;
+        box-shadow: none;
+        z-index: 1;
+      }
+      @media (prefers-color-scheme: dark) {
+        .__boot_frame { background: #0E0E0E; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="__boot_frame"></div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2025-2026 SenWeaver
+// Licensed under the MIT License.
+
+pub mod builder;
+pub mod git;
+pub mod lsp_ctx;
+pub mod open_files;
+pub mod outline_ctx;
+pub mod rag_ctx;
+pub mod symbols_ctx;

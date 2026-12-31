@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <linearGradient id="dusk" x2=".3" y2="1"><stop stop-color="#101937"/><stop offset=".62" stop-color="#783b58"/><stop offset="1" stop-color="#ef7653"/></linearGradient>
+    <g id="fighter" stroke-linejoin="round" stroke="#201a32" stroke-width="3">
+      <path fill="#19172c" d="M-17-41q-51-12-75 23l36-12-25 18q48-2 64-29"/>
+      <circle cx="-22" cy="-55" r="12" fill="#17152c"/>
+      <path fill="#ffd6ba" d="M-20-43q29-30 35 0l-1 19-15 2-2 15-18-8z"/>
+      <path fill="#17152c" d="M-20-22q-22-36 16-39 20-1 24 21L6-47l-4 16-5-15z"/>
+      <path fill="currentColor" d="M-41 15l-37 6-26 54 35-12 8-21 31 8 44 18 46-83-22-5-36 50-26-22z"/>
+      <path fill="currentColor" d="M-54 13l32-36 23 6 28 3 14-11 5 16-33 17-17-5-18 21 2 12-55 8z"/>
+      <path fill="#19182b" d="M-44 8l25 13-4 9-26-13zM39-22l13-20 13 8-6 22z"/>
+      <path stroke="#fff1c1" stroke-width="2" fill="none" d="M-13-15l-6 14-15 13M21 28l21-38M-59 27l-22 28"/>
+    </g>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h300v400H0z"/>
+  <circle fill="#ffdeb1" cx="152" cy="154" r="94"/>
+  <path fill="#251a32" d="M0 68q70 28 148-30 72 50 152 31l-42 27v216h-12V98H51v214H39V94zM0 308l300-17v109H0z"/>
+  <path fill="#ff4539" d="M0 62q-32 186 148 142Q7 251 0 338z"/>
+  <path fill="#32b5fe" d="M300 23q-33 117-176 182 129-45 176 69z"/>
+  <use href="#fighter" transform="translate(94 241) rotate(-15) scale(1.19)" color="#ed3c3c"/>
+  <use href="#fighter" transform="translate(216 158) rotate(-39) scale(-1 1)" color="#25b9b1"/>
+  <path fill="none" stroke="#ff9346" stroke-width="7" d="M-20 142Q27 255 149 202 37 216-27 375"/>
+  <path fill="none" stroke="#82edff" stroke-width="6" d="M312 23q-8 159-163 179 116-18 176 86"/>
+  <path fill="#fff8cf" d="M147 197l-13-80 20 75 33-27-26 34 105-24-102 33 27 36-38-27-38 101 24-103-116 29 109-43-58-24z"/>
+</svg>

@@ -1,0 +1,12 @@
+node_modules/**
+**/node_modules/**
+**/.vite-temp/**
+**/.vite/**
+**/dist/**
+**/target/**
+**/*.log
+desktop/node_modules/**
+desktop/dist/**
+.senweavercoding/**
+**/.senweavercoding/**
+**/*.plan.md

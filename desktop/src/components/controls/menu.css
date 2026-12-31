@@ -1,0 +1,47 @@
+/* SPDX-License-Identifier: MIT */
+/* Copyright (c) 2025-2026 SenWeaverCoding */
+
+.sw-menu {
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background: var(--color-surface-elevated);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  color: var(--color-text-primary);
+  box-shadow: var(--shadow-dropdown);
+}
+
+.sw-menu-item {
+  border-radius: 0.5rem;
+  transition: background-color 120ms ease;
+  overflow-wrap: anywhere;
+}
+
+.sw-menu .sw-menu-item:not([class~='h-6'], [class~='h-7'], [class~='h-8']) {
+  min-height: var(--menu-row-height, 2.125rem);
+}
+
+.sw-menu-item:disabled, .sw-menu-item[aria-disabled='true'] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.sw-menu-item[aria-checked='true'] {
+  background: var(--color-surface-selected);
+}
+
+.sw-menu-item[aria-disabled='true']:hover {
+  background: transparent;
+}
+
+.sw-menu-item:hover:not(:disabled),
+.sw-menu-item:focus-visible {
+  background-color: color-mix(in srgb, var(--color-text-primary) 8%, transparent);
+}
+
+.sw-menu-item:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: -2px;
+}

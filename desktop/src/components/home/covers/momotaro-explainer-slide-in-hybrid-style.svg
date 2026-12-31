@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <g id="peach"><path fill="#5f9756" d="M0 0q-39-5-44-32Q-8-31 0 0q10-35 45-26Q32 0 0 0"/><path fill="#ff8a84" d="M0-60Q49-31 28-9 0 12-28-9-49-31 0-60"/><path d="M0-60q21 35 0 54" stroke="#de5453" fill="none" stroke-width="3"/></g>
+    <g id="row"><rect width="270" height="74" rx="10" fill="#fffdfa"/><path d="M90 22h120" stroke="#294874" stroke-width="9"/><path d="M90 40h161m-161 11h142m-142 11h92" stroke="#b4bccc" stroke-width="4"/></g>
+  </defs>
+  <path fill="#ffe9b2" d="M0 0h300v400H0z"/><path fill="#1c4274" d="M0 0h300v60H0z"/>
+  <text x="150" y="40" text-anchor="middle" font-size="27" fill="white" font-family="sans-serif" font-weight="bold">桃太郎の物語</text>
+  <circle cx="150" cy="164" r="91" fill="#ffbf62"/><path fill="#81b588" d="M0 176q60-104 148 14 85-139 152-46v109H0z"/>
+  <use href="#peach" transform="translate(49 195) scale(.9)"/>
+  <path fill="#295383" d="M82 229l10-34q58-36 116 0l12 34z"/><path fill="#fff" d="M109 183l41 38 39-38z"/>
+  <g fill="#312834"><circle cx="150" cy="142" r="62"/><circle cx="150" cy="81" r="17"/></g>
+  <rect x="94" y="125" width="112" height="71" rx="35" fill="#ffc99c"/>
+  <path fill="#fff" d="M88 109h124v20H88z"/><use href="#peach" transform="translate(150 129) scale(.35)"/>
+  <g fill="#312834"><circle cx="130" cy="155" r="5"/><circle cx="170" cy="155" r="5"/><path d="M139 169q11 17 22 0z"/></g>
+  <g fill="#ff8e80"><ellipse cx="113" cy="167" rx="9" ry="6"/><ellipse cx="187" cy="167" rx="9" ry="6"/></g>
+  <path stroke="#594331" stroke-width="5" d="M222 230l-6-142"/><path fill="#ef6151" d="M219 90h60l-13 21 13 21h-59z"/><circle cx="243" cy="111" r="12" fill="white"/>
+  <use href="#row" x="15" y="225"/><use href="#row" x="15" y="309"/><use href="#peach" transform="translate(60 287) scale(.8)"/>
+  <path fill="#62aac0" d="M26 372l33-53 34 53z"/><path fill="#d9fff7" d="M44 343l15-24 15 24-11-5-6 7-4-7z"/>
+</svg>

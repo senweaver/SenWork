@@ -1,0 +1,69 @@
+.sw-minimal-stack {
+  --sw-bar-width: 168px;
+  --sw-bar-height: 64px;
+  --sw-stack-padding: 16px;
+  --sw-stack-gap: 10px;
+  padding: min(var(--sw-stack-padding), 8vw);
+  gap: var(--sw-stack-gap);
+}
+
+.sw-minimal-stack > .sw-menu {
+  min-height: 0;
+  width: 204px;
+  max-width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.sw-minimal-stack > .sw-menu input[type='range'] {
+  height: 16px;
+  vertical-align: middle;
+}
+
+.sw-minimal-stack .sw-menu-item {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.sw-minimal-stack > [role='button'] {
+  max-width: 100%;
+  width: var(--sw-bar-width);
+  height: min(var(--sw-bar-height), 100%);
+  min-width: 0;
+  column-gap: clamp(4px, 4vw, 10px);
+}
+
+.sw-minimal-input [data-minimal-pane][aria-hidden='false'] {
+  min-width: 0;
+  min-height: 0;
+  max-height: 100%;
+  width: 100%;
+  overflow: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+.sw-minimal-input [data-minimal-pane='code'][aria-hidden='false']:has(#file-search-menu, #slash-command-menu, #local-slash-command-panel) {
+  overflow: visible;
+}
+
+.sw-minimal-input [data-minimal-pane] > div {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sw-minimal-input [data-minimal-pane='computer'] :is(button, span, p, div):is([class*='text-[9.5px]'], [class*='text-[10px]'], [class*='text-[10.5px]'], [class*='text-[11px]']):not(.material-symbols-outlined) {
+  font-size: 0.75rem;
+}
+
+.sw-minimal-input [data-minimal-pane='computer'] button.rounded-md {
+  min-height: 26px;
+}
+
+:is(.sw-minimal-input, .sw-minimal-stack) :is(button, textarea, input, [role='button']):focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: -2px;
+}

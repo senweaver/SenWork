@@ -1,0 +1,32 @@
+# cargo-mutants configuration for core modules.
+#
+# Excludes auto-generated / schema / gateway-route surfaces where
+# mutation testing produces false positives without meaningful signal.
+
+exclude_globs = [
+    "src/config/schema.rs",
+    "src/channels/**/*.rs",
+    "src/gateway/api.rs",
+    "src/tui/**/*.rs",
+    "src/gui/**/*.rs",
+    "src/providers/**/*.rs",
+    "src/main.rs",
+    "src/lib.rs",
+    "dev/**/*.rs",
+    "benches/**/*.rs",
+    "tests/**/*.rs",
+]
+
+examine_globs = [
+    "src/apply_model/**/*.rs",
+    "src/inline_completion/**/*.rs",
+    "src/context_resolver/**/*.rs",
+    "src/evals/**/*.rs",
+    "src/services/lsp_rename.rs",
+    "src/agent/turn_engine/**/*.rs",
+    "src/code_intel/symbol_graph/incremental.rs",
+]
+
+timeout_multiplier = 3.0
+
+error_values = ["Default::default()"]

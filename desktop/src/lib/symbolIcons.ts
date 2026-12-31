@@ -1,0 +1,93 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2025-2026 SenWeaver
+// Licensed under the MIT License.
+
+const SYMBOLS: Record<string, string> = {
+  sparkles: 'auto_awesome',
+  clapperboard: 'movie',
+  code: 'code',
+  feather: 'edit_note',
+  'graduation-cap': 'school',
+  palette: 'palette',
+  pen: 'edit',
+  presentation: 'co_present',
+  rocket: 'rocket_launch',
+  search: 'search',
+  'shield-check': 'verified_user',
+  table: 'table_chart',
+  target: 'ads_click',
+  users: 'groups',
+  wallet: 'account_balance_wallet',
+  briefcase: 'work',
+  book: 'menu_book',
+  chart: 'monitoring',
+  megaphone: 'campaign',
+  scale: 'balance',
+  heart: 'favorite',
+  globe: 'public',
+  camera: 'photo_camera',
+  music: 'music_note',
+  lightbulb: 'lightbulb',
+  brain: 'psychology',
+  mail: 'mail',
+  monitor: 'desktop_windows',
+  report: 'description',
+  slides: 'co_present',
+  sheet: 'table_chart',
+  minutes: 'event_note',
+  research: 'travel_explore',
+  explain: 'school',
+  bug: 'bug_report',
+  feature: 'add_box',
+  review: 'rate_review',
+  refactor: 'construction',
+  web: 'web',
+  image: 'image',
+  video: 'movie',
+  poster: 'wallpaper',
+  voice: 'record_voice_over',
+  product: 'shopping_bag',
+  storyboard: 'view_carousel',
+  folder: 'folder',
+  form: 'edit_document',
+  rename: 'drive_file_rename_outline',
+  collect: 'dataset',
+}
+
+export const EXPERT_ICON_KEYS = [
+  'sparkles',
+  'briefcase',
+  'pen',
+  'feather',
+  'presentation',
+  'table',
+  'chart',
+  'code',
+  'shield-check',
+  'rocket',
+  'megaphone',
+  'target',
+  'graduation-cap',
+  'book',
+  'wallet',
+  'scale',
+  'palette',
+  'camera',
+  'clapperboard',
+  'music',
+  'search',
+  'globe',
+  'lightbulb',
+  'brain',
+  'users',
+  'heart',
+  'mail',
+]
+
+export function symbolFor(name: string | null | undefined, fallback = 'auto_awesome'): string {
+  const key = (name ?? '').trim().toLowerCase()
+  if (!key) return fallback
+  const mapped = SYMBOLS[key]
+  if (mapped) return mapped
+  return /^[a-z_]+$/.test(key) ? key : fallback
+}

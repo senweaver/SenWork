@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <pattern id="streets" width="58" height="72" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#f4e0b3" stroke="#fff7db" stroke-width="6" d="M0 0h58v72H0zM0 34h58M31 34v38"/></pattern>
+    <g id="temple" stroke="#663d2b" stroke-width="2"><path fill="#cb5835" d="M-21 0v-42h42V0z"/><path fill="#284d46" d="M-33-19q18 2 33-19 15 21 33 19l-10 7h-46zm5-22q16 1 28-19 12 20 28 19l-9 7h-38z"/><path fill="#ffcd67" d="M-6 0v-12H6V0z"/></g>
+    <g id="bowl" stroke="#763629" stroke-width="2"><path fill="#fff9da" d="M-29-12Q0 39 29-12z"/><ellipse cy="-12" rx="29" ry="10" fill="#d44721"/><path stroke="#ffd26b" fill="none" stroke-width="5" d="M-21-11l9-4 8 8 8-10 12 8"/><path d="M9-12l18-32m-12 32 18-30"/></g>
+  </defs>
+  <path fill="url(#streets)" d="M0 0h300v400H0z"/>
+  <path fill="none" stroke="#86c9c0" stroke-width="21" d="M-7 134C171 107 43 342 313 298"/>
+  <path fill="#acc67e" d="M0 220q91 35 72 105L0 350zM300 65l-96 31 28 44 68 13z"/>
+  <path fill="none" stroke="#d77c38" stroke-width="5" stroke-dasharray="8 5" d="M46 118Q129 62 248 123T235 277 69 337 46 118"/>
+  <g font-family="serif" font-weight="bold" text-anchor="middle"><text x="150" y="33" font-size="15" letter-spacing="5" fill="#254338">CHENGDU</text><text x="150" y="70" font-size="32" fill="#ad3821">成都美食地图</text></g>
+  <use href="#temple" x="54" y="144"/><use href="#temple" x="242" y="348"/><use href="#bowl" x="235" y="135"/><use href="#bowl" x="73" y="319"/>
+  <g stroke="#262e29" stroke-width="4" fill="#262e29"><ellipse cx="150" cy="254" rx="54" ry="43"/><ellipse cx="150" cy="254" rx="36" ry="42" fill="#fff9e9"/><circle cx="105" cy="158" r="20"/><circle cx="195" cy="158" r="20"/><ellipse cx="150" cy="190" rx="62" ry="51" fill="#fff9e9"/><ellipse rx="14" ry="20" transform="translate(123 188) rotate(32)"/><ellipse rx="14" ry="20" transform="translate(177 188) rotate(-32)"/><ellipse cx="150" cy="204" rx="7" ry="4"/><path fill="none" d="M140 214q10 10 20 0"/></g>
+  <g fill="white"><circle cx="126" cy="184" r="4"/><circle cx="174" cy="184" r="4"/></g>
+  <path stroke="#396942" stroke-width="6" d="M179 284l59-109"/><path fill="#498548" d="M209 228q2-67-12-70-17 43 12 70 50-4 57-33-42 2-57 33"/>
+</svg>

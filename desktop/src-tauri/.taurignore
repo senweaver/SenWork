@@ -1,0 +1,24 @@
+# Tauri dev/build watcher ignore (gitignore-style). Keep this in sync with
+# any path the running app writes back into one of Tauri's watch roots,
+# otherwise saving that file triggers a full app rebuild + restart and
+# the user sees the desktop window flash / "crash".
+#
+.senwork/
+**/.senwork/
+.senweavercoding/**
+**/.senweavercoding/**
+**/*.plan.md
+.senweavercoding-state/**
+**/.senweavercoding-state/**
+.senweavercoding-cache/**
+**/.senweavercoding-cache/**
+
+node_modules/**
+**/node_modules/**
+**/.vite-temp/**
+**/.vite/**
+**/dist/**
+**/target/**
+**/*.log
+desktop/node_modules/**
+desktop/dist/**

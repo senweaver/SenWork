@@ -1,0 +1,52 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2025-2026 SenWeaver
+// Licensed under the MIT License.
+
+#[derive(Debug, Clone, PartialEq)]
+pub struct ProviderHealthRow {
+    pub provider: String,
+    pub model: String,
+    pub success_rate: f64,
+    pub p95_latency_ms: u64,
+    pub retries_per_req: f64,
+    pub cost_per_1k_tok: f64,
+}
+
+impl ProviderHealthRow {
+
+    pub fn is_unhealthy(&self) -> bool {
+        self.success_rate < 0.80
+    }
+}
+
+#[derive(Debug, Clone, Default)]
+pub struct ProviderHealthView {
+    rows: Vec<ProviderHealthRow>,
+}
+
+impl ProviderHealthView {
+    pub fn from_rows(mut rows: Vec<ProviderHealthRow>) -> Self {
+        rows.sort_by(|a, b| a.provider.cmp(&b.provider).then(a.model.cmp(&b.model)));
+        Self { rows }
+    }
+
+    pub fn rows(&self) -> &[ProviderHealthRow] {
+        &self.rows
+    }
+
+    pub fn row_count(&self) -> usize {
+        self.rows.len()
+    }
+
+    pub fn unhealthy_count(&self) -> usize {
+        self.rows.iter().filter(|r| r.is_unhealthy()).count()
+    }
+
+    pub fn header_line(&self) -> String {
+        format!(
+            "{} providers · {} unhealthy",
+            self.row_count(),
+            self.unhealthy_count(),
+        )
+    }
+}
